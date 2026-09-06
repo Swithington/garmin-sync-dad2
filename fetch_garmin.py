@@ -10,7 +10,7 @@ import json
 import urllib.request
 import urllib.parse
 import logging
-import pickle
+
 from datetime import date, timedelta
 from garminconnect import Garmin
 
@@ -51,6 +51,14 @@ def decimal_mins_to_mmss(value):
         return f"{mins}:{secs:02d}"
     except (ValueError, TypeError):
         return ""
+
+def get_garmin_client():
+    """Log in fresh each run — GitHub Actions has no persistent storage."""
+    print("Logging in to Garmin Connect...")
+    client = Garmin(email=GARMIN_EMAIL, password=GARMIN_PASSWORD)
+    client.login()
+    print("Login successful")
+    return client
 
 
 # -- Weather ------------------------------------------------------------------
