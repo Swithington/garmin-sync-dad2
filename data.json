@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-07-25",
-    "total_days": 374,
+    "updated_at": "2026-09-06",
+    "total_days": 417,
     "first_date": "2025-07-17",
-    "last_date": "2026-07-25"
+    "last_date": "2026-09-06"
   },
   "days": {
     "2025-07-17": {
@@ -32256,6 +32256,3746 @@
         "resting_hr": 55.0
       },
       "activities": []
+    },
+    "2026-07-26": {
+      "date": "2026-07-26",
+      "wellness": {
+        "date": "2026-07-26",
+        "sleep": {
+          "score": 80,
+          "duration_hrs": 7.88,
+          "deep_hrs": 1.97,
+          "rem_hrs": 1.92,
+          "light_hrs": 4.0,
+          "awake_hrs": 0.98
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 56,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 45,
+          "drained": 56
+        },
+        "avg_stress": null,
+        "resting_hr": 52.0
+      },
+      "activities": []
+    },
+    "2026-07-27": {
+      "date": "2026-07-27",
+      "wellness": {
+        "date": "2026-07-27",
+        "sleep": {
+          "score": 76,
+          "duration_hrs": 6.88,
+          "deep_hrs": 0.95,
+          "rem_hrs": 1.0,
+          "light_hrs": 4.93,
+          "awake_hrs": 0.57
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 48,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 44,
+          "drained": 48
+        },
+        "avg_stress": null,
+        "resting_hr": 51.0
+      },
+      "activities": [
+        {
+          "activity_id": 23754938370,
+          "name": "Kensington and Chelsea Walking",
+          "type": "walking",
+          "distance_km": 0.78,
+          "duration": "13:13",
+          "avg_hr": 94.0,
+          "max_hr": 107.0,
+          "avg_pace_min_km": "16:57",
+          "elevation_gain_m": 2.0,
+          "training_effect": 0.4000000059604645,
+          "vo2max": 45.0,
+          "calories": 68.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23754095048,
+          "name": "Kensington and Chelsea Running",
+          "type": "running",
+          "distance_km": 1.81,
+          "duration": "10:09",
+          "avg_hr": 157.0,
+          "max_hr": 171.0,
+          "avg_pace_min_km": "5:36",
+          "elevation_gain_m": 4.0,
+          "training_effect": 3.200000047683716,
+          "vo2max": 45.0,
+          "calories": 127.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.2,
+            "zone_2_mins": 0.3,
+            "zone_3_mins": 0.3,
+            "zone_4_mins": 1.0,
+            "zone_5_mins": 8.1
+          },
+          "weather": {
+            "temp_c": 24.8,
+            "humidity_pct": 41,
+            "wind_kph": 10.8,
+            "weather_desc": "Mainly clear"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:35",
+              "pace_min_km": "5:35",
+              "avg_hr": 148.0,
+              "max_hr": 165.0,
+              "avg_cadence": 167.59375,
+              "elevation_gain": 0.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.811,
+              "duration": "4:34",
+              "pace_min_km": "5:37",
+              "avg_hr": 168.0,
+              "max_hr": 171.0,
+              "avg_cadence": 168.953125,
+              "elevation_gain": 4.0
+            }
+          ]
+        },
+        {
+          "activity_id": 23750065278,
+          "name": "Kensington and Chelsea Walking",
+          "type": "walking",
+          "distance_km": 0.8,
+          "duration": "9:38",
+          "avg_hr": 88.0,
+          "max_hr": 99.0,
+          "avg_pace_min_km": "12:04",
+          "elevation_gain_m": 4.0,
+          "training_effect": 0.30000001192092896,
+          "vo2max": 45.0,
+          "calories": 51.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23747645142,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 2.06,
+          "duration": "10:18",
+          "avg_hr": 83.0,
+          "max_hr": 98.0,
+          "avg_pace_min_km": "5:01",
+          "elevation_gain_m": 3.0,
+          "training_effect": 0.20000000298023224,
+          "vo2max": null,
+          "calories": 41.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23746879964,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 1.99,
+          "duration": "7:29",
+          "avg_hr": 105.0,
+          "max_hr": 115.0,
+          "avg_pace_min_km": "3:45",
+          "elevation_gain_m": 11.0,
+          "training_effect": 0.699999988079071,
+          "vo2max": null,
+          "calories": 53.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23746684077,
+          "name": "Kensington and Chelsea Walking",
+          "type": "walking",
+          "distance_km": 0.73,
+          "duration": "8:36",
+          "avg_hr": 93.0,
+          "max_hr": 102.0,
+          "avg_pace_min_km": "11:44",
+          "elevation_gain_m": 1.0,
+          "training_effect": 0.4000000059604645,
+          "vo2max": 45.0,
+          "calories": 50.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-07-28": {
+      "date": "2026-07-28",
+      "wellness": {
+        "date": "2026-07-28",
+        "sleep": {
+          "score": 81,
+          "duration_hrs": 7.9,
+          "deep_hrs": 1.03,
+          "rem_hrs": 1.28,
+          "light_hrs": 5.58,
+          "awake_hrs": 0.28
+        },
+        "hrv": {
+          "weekly_avg": 31,
+          "last_night": null,
+          "5min_high": 52,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 70,
+          "drained": 46
+        },
+        "avg_stress": null,
+        "resting_hr": 51.0
+      },
+      "activities": [
+        {
+          "activity_id": 23760475120,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 5.9,
+          "duration": "25:29",
+          "avg_hr": 119.0,
+          "max_hr": 156.0,
+          "avg_pace_min_km": "4:19",
+          "elevation_gain_m": 28.0,
+          "training_effect": 2.799999952316284,
+          "vo2max": null,
+          "calories": 217.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-07-29": {
+      "date": "2026-07-29",
+      "wellness": {
+        "date": "2026-07-29",
+        "sleep": {
+          "score": 83,
+          "duration_hrs": 8.55,
+          "deep_hrs": 2.05,
+          "rem_hrs": 2.55,
+          "light_hrs": 3.95,
+          "awake_hrs": 0.37
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 65,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 23,
+          "drained": 53
+        },
+        "avg_stress": null,
+        "resting_hr": 54.0
+      },
+      "activities": []
+    },
+    "2026-07-30": {
+      "date": "2026-07-30",
+      "wellness": {
+        "date": "2026-07-30",
+        "sleep": {
+          "score": 80,
+          "duration_hrs": 6.63,
+          "deep_hrs": 1.42,
+          "rem_hrs": 0.98,
+          "light_hrs": 4.23,
+          "awake_hrs": 0.1
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 67,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 58,
+          "drained": 47
+        },
+        "avg_stress": null,
+        "resting_hr": 51.0
+      },
+      "activities": [
+        {
+          "activity_id": 23792799727,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 1.44,
+          "duration": "12:50",
+          "avg_hr": 98.0,
+          "max_hr": 120.0,
+          "avg_pace_min_km": "8:53",
+          "elevation_gain_m": 4.0,
+          "training_effect": 0.6000000238418579,
+          "vo2max": null,
+          "calories": 75.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23792329751,
+          "name": "Kensington and Chelsea Running",
+          "type": "running",
+          "distance_km": 1.82,
+          "duration": "10:29",
+          "avg_hr": 125.0,
+          "max_hr": 149.0,
+          "avg_pace_min_km": "5:46",
+          "elevation_gain_m": 2.0,
+          "training_effect": 2.5,
+          "vo2max": 45.0,
+          "calories": 111.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.3,
+            "zone_2_mins": 0.4,
+            "zone_3_mins": 9.7,
+            "zone_4_mins": 0.1,
+            "zone_5_mins": 0.0
+          },
+          "weather": {
+            "temp_c": 24.6,
+            "humidity_pct": 52,
+            "wind_kph": 11.6,
+            "weather_desc": "Drizzle"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:37",
+              "pace_min_km": "5:37",
+              "avg_hr": 123.0,
+              "max_hr": 134.0,
+              "avg_cadence": 166.296875,
+              "elevation_gain": 0.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.819,
+              "duration": "4:52",
+              "pace_min_km": "5:56",
+              "avg_hr": 128.0,
+              "max_hr": 149.0,
+              "avg_cadence": 166.828125,
+              "elevation_gain": 2.0
+            }
+          ]
+        }
+      ]
+    },
+    "2026-07-31": {
+      "date": "2026-07-31",
+      "wellness": {
+        "date": "2026-07-31",
+        "sleep": {
+          "score": 84,
+          "duration_hrs": 8.12,
+          "deep_hrs": 0.82,
+          "rem_hrs": 1.85,
+          "light_hrs": 5.45,
+          "awake_hrs": 0.35
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 58,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 63,
+          "drained": 53
+        },
+        "avg_stress": null,
+        "resting_hr": 50.0
+      },
+      "activities": [
+        {
+          "activity_id": 23797926418,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 2.25,
+          "duration": "8:57",
+          "avg_hr": 91.0,
+          "max_hr": 123.0,
+          "avg_pace_min_km": "3:59",
+          "elevation_gain_m": 3.0,
+          "training_effect": 0.4000000059604645,
+          "vo2max": null,
+          "calories": 46.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23797427211,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 2.36,
+          "duration": "11:13",
+          "avg_hr": 103.0,
+          "max_hr": 122.0,
+          "avg_pace_min_km": "4:45",
+          "elevation_gain_m": 8.0,
+          "training_effect": 0.800000011920929,
+          "vo2max": null,
+          "calories": 75.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-01": {
+      "date": "2026-08-01",
+      "wellness": {
+        "date": "2026-08-01",
+        "sleep": {
+          "score": 75,
+          "duration_hrs": 8.95,
+          "deep_hrs": 1.12,
+          "rem_hrs": 1.15,
+          "light_hrs": 6.68,
+          "awake_hrs": 0.92
+        },
+        "hrv": {
+          "weekly_avg": 29,
+          "last_night": null,
+          "5min_high": 68,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 46,
+          "drained": 48
+        },
+        "avg_stress": null,
+        "resting_hr": 51.0
+      },
+      "activities": [
+        {
+          "activity_id": 23816485922,
+          "name": "Kensington and Chelsea Walking",
+          "type": "walking",
+          "distance_km": 1.03,
+          "duration": "18:52",
+          "avg_hr": 76.0,
+          "max_hr": 106.0,
+          "avg_pace_min_km": "18:16",
+          "elevation_gain_m": 2.0,
+          "training_effect": 0.4000000059604645,
+          "vo2max": null,
+          "calories": 79.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-02": {
+      "date": "2026-08-02",
+      "wellness": {
+        "date": "2026-08-02",
+        "sleep": {
+          "score": 86,
+          "duration_hrs": 8.25,
+          "deep_hrs": 2.0,
+          "rem_hrs": 2.25,
+          "light_hrs": 4.0,
+          "awake_hrs": 0.15
+        },
+        "hrv": {
+          "weekly_avg": 29,
+          "last_night": null,
+          "5min_high": 61,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 36,
+          "drained": 46
+        },
+        "avg_stress": null,
+        "resting_hr": 55.0
+      },
+      "activities": [
+        {
+          "activity_id": 23828267182,
+          "name": "Kensington and Chelsea Running",
+          "type": "running",
+          "distance_km": 1.79,
+          "duration": "10:10",
+          "avg_hr": 139.0,
+          "max_hr": 164.0,
+          "avg_pace_min_km": "5:41",
+          "elevation_gain_m": 4.0,
+          "training_effect": 2.799999952316284,
+          "vo2max": 45.0,
+          "calories": 114.0,
+          "hr_drift_pct": 0.7,
+          "hr_zones": {
+            "zone_1_mins": 0.2,
+            "zone_2_mins": 1.1,
+            "zone_3_mins": 2.2,
+            "zone_4_mins": 4.0,
+            "zone_5_mins": 2.6
+          },
+          "weather": {
+            "temp_c": 25.1,
+            "humidity_pct": 33,
+            "wind_kph": 15.5,
+            "weather_desc": "Overcast"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:41",
+              "pace_min_km": "5:41",
+              "avg_hr": 127.0,
+              "max_hr": 146.0,
+              "avg_cadence": 166.984375,
+              "elevation_gain": 1.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.785,
+              "duration": "4:28",
+              "pace_min_km": "5:41",
+              "avg_hr": 155.0,
+              "max_hr": 164.0,
+              "avg_cadence": 172.75,
+              "elevation_gain": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    "2026-08-03": {
+      "date": "2026-08-03",
+      "wellness": {
+        "date": "2026-08-03",
+        "sleep": {
+          "score": 79,
+          "duration_hrs": 6.95,
+          "deep_hrs": 1.03,
+          "rem_hrs": 0.83,
+          "light_hrs": 5.08,
+          "awake_hrs": 0.25
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 94,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 58,
+          "drained": 57
+        },
+        "avg_stress": null,
+        "resting_hr": 50.0
+      },
+      "activities": [
+        {
+          "activity_id": 23839861702,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 1.35,
+          "duration": "5:44",
+          "avg_hr": 78.0,
+          "max_hr": 91.0,
+          "avg_pace_min_km": "4:14",
+          "elevation_gain_m": 4.0,
+          "training_effect": 0.10000000149011612,
+          "vo2max": null,
+          "calories": 19.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23836782245,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 2.09,
+          "duration": "10:32",
+          "avg_hr": 97.0,
+          "max_hr": 134.0,
+          "avg_pace_min_km": "5:02",
+          "elevation_gain_m": 7.0,
+          "training_effect": 0.8999999761581421,
+          "vo2max": null,
+          "calories": 63.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23836306762,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 1.92,
+          "duration": "7:53",
+          "avg_hr": 102.0,
+          "max_hr": 135.0,
+          "avg_pace_min_km": "4:06",
+          "elevation_gain_m": 6.0,
+          "training_effect": 1.5,
+          "vo2max": null,
+          "calories": 54.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-04": {
+      "date": "2026-08-04",
+      "wellness": {
+        "date": "2026-08-04",
+        "sleep": {
+          "score": 86,
+          "duration_hrs": 7.73,
+          "deep_hrs": 1.23,
+          "rem_hrs": 1.65,
+          "light_hrs": 4.85,
+          "awake_hrs": 0.08
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 49,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 55,
+          "drained": 53
+        },
+        "avg_stress": null,
+        "resting_hr": 50.0
+      },
+      "activities": [
+        {
+          "activity_id": 23852744437,
+          "name": "Kensington and Chelsea Running",
+          "type": "running",
+          "distance_km": 2.4,
+          "duration": "13:31",
+          "avg_hr": 152.0,
+          "max_hr": 168.0,
+          "avg_pace_min_km": "5:37",
+          "elevation_gain_m": 7.0,
+          "training_effect": 3.299999952316284,
+          "vo2max": 45.0,
+          "calories": 165.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.4,
+            "zone_2_mins": 0.2,
+            "zone_3_mins": 0.5,
+            "zone_4_mins": 4.9,
+            "zone_5_mins": 7.5
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:46",
+              "pace_min_km": "5:46",
+              "avg_hr": 140.0,
+              "max_hr": 151.0,
+              "avg_cadence": 166.203125,
+              "elevation_gain": 1.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:23",
+              "pace_min_km": "5:23",
+              "avg_hr": 161.0,
+              "max_hr": 168.0,
+              "avg_cadence": 174.15625,
+              "elevation_gain": 5.0
+            },
+            {
+              "split_number": 3,
+              "split_type": "lap",
+              "distance_km": 0.404,
+              "duration": "2:23",
+              "pace_min_km": "5:53",
+              "avg_hr": 165.0,
+              "max_hr": 166.0,
+              "avg_cadence": 170.015625,
+              "elevation_gain": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "2026-08-05": {
+      "date": "2026-08-05",
+      "wellness": {
+        "date": "2026-08-05",
+        "sleep": {
+          "score": 75,
+          "duration_hrs": 6.3,
+          "deep_hrs": 1.1,
+          "rem_hrs": 0.93,
+          "light_hrs": 4.27,
+          "awake_hrs": 0.23
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 61,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 51,
+          "drained": 52
+        },
+        "avg_stress": null,
+        "resting_hr": 50.0
+      },
+      "activities": []
+    },
+    "2026-08-06": {
+      "date": "2026-08-06",
+      "wellness": {
+        "date": "2026-08-06",
+        "sleep": {
+          "score": 59,
+          "duration_hrs": 7.07,
+          "deep_hrs": 0.88,
+          "rem_hrs": 1.2,
+          "light_hrs": 4.98,
+          "awake_hrs": 0.9
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 63,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 52,
+          "drained": 60
+        },
+        "avg_stress": null,
+        "resting_hr": 48.0
+      },
+      "activities": [
+        {
+          "activity_id": 23879370420,
+          "name": "Kensington and Chelsea Running",
+          "type": "running",
+          "distance_km": 1.8,
+          "duration": "10:33",
+          "avg_hr": 140.0,
+          "max_hr": 158.0,
+          "avg_pace_min_km": "5:50",
+          "elevation_gain_m": 2.0,
+          "training_effect": 2.700000047683716,
+          "vo2max": 45.0,
+          "calories": 118.0,
+          "hr_drift_pct": 0.7,
+          "hr_zones": {
+            "zone_1_mins": 0.3,
+            "zone_2_mins": 0.4,
+            "zone_3_mins": 2.2,
+            "zone_4_mins": 4.5,
+            "zone_5_mins": 3.0
+          },
+          "weather": {
+            "temp_c": 20.9,
+            "humidity_pct": 35,
+            "wind_kph": 9.4,
+            "weather_desc": "Clear"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:54",
+              "pace_min_km": "5:54",
+              "avg_hr": 130.0,
+              "max_hr": 144.0,
+              "avg_cadence": 163.703125,
+              "elevation_gain": 0.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.805,
+              "duration": "4:39",
+              "pace_min_km": "5:47",
+              "avg_hr": 152.0,
+              "max_hr": 158.0,
+              "avg_cadence": 171.953125,
+              "elevation_gain": 2.0
+            }
+          ]
+        }
+      ]
+    },
+    "2026-08-07": {
+      "date": "2026-08-07",
+      "wellness": {
+        "date": "2026-08-07",
+        "sleep": {
+          "score": 75,
+          "duration_hrs": 6.37,
+          "deep_hrs": 1.73,
+          "rem_hrs": 1.0,
+          "light_hrs": 3.63,
+          "awake_hrs": 0.32
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 50,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 79,
+          "drained": 41
+        },
+        "avg_stress": null,
+        "resting_hr": 48.0
+      },
+      "activities": []
+    },
+    "2026-08-08": {
+      "date": "2026-08-08",
+      "wellness": {
+        "date": "2026-08-08",
+        "sleep": {
+          "score": 85,
+          "duration_hrs": 10.43,
+          "deep_hrs": 1.95,
+          "rem_hrs": 3.22,
+          "light_hrs": 5.27,
+          "awake_hrs": 0.37
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 61,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 41,
+          "drained": 53
+        },
+        "avg_stress": null,
+        "resting_hr": 48.0
+      },
+      "activities": [
+        {
+          "activity_id": 23902913590,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.42,
+          "duration": "50:40",
+          "avg_hr": 81.0,
+          "max_hr": 142.0,
+          "avg_pace_min_km": "35:46",
+          "elevation_gain_m": 30.0,
+          "training_effect": 1.7999999523162842,
+          "vo2max": 45.0,
+          "calories": 192.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23897226463,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.13,
+          "duration": "22:37",
+          "avg_hr": 100.0,
+          "max_hr": 132.0,
+          "avg_pace_min_km": "20:05",
+          "elevation_gain_m": 25.0,
+          "training_effect": 1.2999999523162842,
+          "vo2max": 45.0,
+          "calories": 129.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-09": {
+      "date": "2026-08-09",
+      "wellness": {
+        "date": "2026-08-09",
+        "sleep": {
+          "score": 81,
+          "duration_hrs": 10.67,
+          "deep_hrs": 2.5,
+          "rem_hrs": 4.15,
+          "light_hrs": 4.02,
+          "awake_hrs": 0.48
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 75,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 36,
+          "drained": 45
+        },
+        "avg_stress": null,
+        "resting_hr": 51.0
+      },
+      "activities": [
+        {
+          "activity_id": 23914264673,
+          "name": "South Lakeland Running",
+          "type": "running",
+          "distance_km": 1.15,
+          "duration": "8:34",
+          "avg_hr": 139.0,
+          "max_hr": 157.0,
+          "avg_pace_min_km": "7:28",
+          "elevation_gain_m": 29.0,
+          "training_effect": 2.299999952316284,
+          "vo2max": 44.0,
+          "calories": 88.0,
+          "hr_drift_pct": 0.7,
+          "hr_zones": {
+            "zone_1_mins": 0.2,
+            "zone_2_mins": 0.2,
+            "zone_3_mins": 1.7,
+            "zone_4_mins": 5.5,
+            "zone_5_mins": 0.7
+          },
+          "weather": {
+            "temp_c": 15.2,
+            "humidity_pct": 88,
+            "wind_kph": 22.3,
+            "weather_desc": "Drizzle"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:09",
+              "pace_min_km": "7:09",
+              "avg_hr": 137.0,
+              "max_hr": 157.0,
+              "avg_cadence": 168.359375,
+              "elevation_gain": 25.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.146,
+              "duration": "1:25",
+              "pace_min_km": "9:43",
+              "avg_hr": 147.0,
+              "max_hr": 156.0,
+              "avg_cadence": 130.5625,
+              "elevation_gain": 5.0
+            }
+          ]
+        },
+        {
+          "activity_id": 23910256977,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.27,
+          "duration": "39:39",
+          "avg_hr": 87.0,
+          "max_hr": 131.0,
+          "avg_pace_min_km": "31:20",
+          "elevation_gain_m": 31.0,
+          "training_effect": 0.699999988079071,
+          "vo2max": 45.0,
+          "calories": 160.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-10": {
+      "date": "2026-08-10",
+      "wellness": {
+        "date": "2026-08-10",
+        "sleep": {
+          "score": 79,
+          "duration_hrs": 8.28,
+          "deep_hrs": 1.13,
+          "rem_hrs": 2.62,
+          "light_hrs": 4.53,
+          "awake_hrs": 0.5
+        },
+        "hrv": {
+          "weekly_avg": 29,
+          "last_night": null,
+          "5min_high": 62,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 33,
+          "drained": 48
+        },
+        "avg_stress": null,
+        "resting_hr": 53.0
+      },
+      "activities": [
+        {
+          "activity_id": 23923729620,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.38,
+          "duration": "42:46",
+          "avg_hr": 102.0,
+          "max_hr": 146.0,
+          "avg_pace_min_km": "30:55",
+          "elevation_gain_m": 42.0,
+          "training_effect": 2.200000047683716,
+          "vo2max": 44.0,
+          "calories": 252.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-11": {
+      "date": "2026-08-11",
+      "wellness": {
+        "date": "2026-08-11",
+        "sleep": {
+          "score": 85,
+          "duration_hrs": 7.77,
+          "deep_hrs": 1.57,
+          "rem_hrs": 1.57,
+          "light_hrs": 4.63,
+          "awake_hrs": 0.15
+        },
+        "hrv": {
+          "weekly_avg": 29,
+          "last_night": null,
+          "5min_high": 93,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 53,
+          "drained": 50
+        },
+        "avg_stress": null,
+        "resting_hr": 50.0
+      },
+      "activities": [
+        {
+          "activity_id": 23941341566,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 0.64,
+          "duration": "10:41",
+          "avg_hr": 87.0,
+          "max_hr": 105.0,
+          "avg_pace_min_km": "16:35",
+          "elevation_gain_m": 10.0,
+          "training_effect": 0.20000000298023224,
+          "vo2max": 44.0,
+          "calories": 47.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23932705226,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.2,
+          "duration": "41:34",
+          "avg_hr": 99.0,
+          "max_hr": 135.0,
+          "avg_pace_min_km": "34:47",
+          "elevation_gain_m": 35.0,
+          "training_effect": 1.2000000476837158,
+          "vo2max": 44.0,
+          "calories": 218.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-12": {
+      "date": "2026-08-12",
+      "wellness": {
+        "date": "2026-08-12",
+        "sleep": {
+          "score": 75,
+          "duration_hrs": 8.63,
+          "deep_hrs": 0.67,
+          "rem_hrs": 1.53,
+          "light_hrs": 6.43,
+          "awake_hrs": 0.38
+        },
+        "hrv": {
+          "weekly_avg": 29,
+          "last_night": null,
+          "5min_high": 76,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 41,
+          "drained": 41
+        },
+        "avg_stress": null,
+        "resting_hr": 53.0
+      },
+      "activities": [
+        {
+          "activity_id": 23953932523,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 0.49,
+          "duration": "8:29",
+          "avg_hr": 90.0,
+          "max_hr": 125.0,
+          "avg_pace_min_km": "17:14",
+          "elevation_gain_m": 15.0,
+          "training_effect": 0.30000001192092896,
+          "vo2max": null,
+          "calories": 40.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23945507524,
+          "name": "South Lakeland Running",
+          "type": "running",
+          "distance_km": 1.42,
+          "duration": "11:20",
+          "avg_hr": 137.0,
+          "max_hr": 161.0,
+          "avg_pace_min_km": "7:59",
+          "elevation_gain_m": 43.0,
+          "training_effect": 2.4000000953674316,
+          "vo2max": 44.0,
+          "calories": 112.0,
+          "hr_drift_pct": -0.7,
+          "hr_zones": {
+            "zone_1_mins": 0.4,
+            "zone_2_mins": 0.5,
+            "zone_3_mins": 2.4,
+            "zone_4_mins": 6.1,
+            "zone_5_mins": 1.6
+          },
+          "weather": {
+            "temp_c": 15.0,
+            "humidity_pct": 75,
+            "wind_kph": 5.8,
+            "weather_desc": "Overcast"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:49",
+              "pace_min_km": "7:49",
+              "avg_hr": 132.0,
+              "max_hr": 153.0,
+              "avg_cadence": 157.8125,
+              "elevation_gain": 23.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.419,
+              "duration": "3:31",
+              "pace_min_km": "8:25",
+              "avg_hr": 148.0,
+              "max_hr": 161.0,
+              "avg_cadence": 154.921875,
+              "elevation_gain": 19.0
+            }
+          ]
+        }
+      ]
+    },
+    "2026-08-13": {
+      "date": "2026-08-13",
+      "wellness": {
+        "date": "2026-08-13",
+        "sleep": {
+          "score": 83,
+          "duration_hrs": 8.72,
+          "deep_hrs": 1.15,
+          "rem_hrs": 2.12,
+          "light_hrs": 5.45,
+          "awake_hrs": 0.27
+        },
+        "hrv": {
+          "weekly_avg": 29,
+          "last_night": null,
+          "5min_high": 61,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 48,
+          "drained": 46
+        },
+        "avg_stress": null,
+        "resting_hr": 52.0
+      },
+      "activities": [
+        {
+          "activity_id": 23964177473,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 0.79,
+          "duration": "25:43",
+          "avg_hr": 83.0,
+          "max_hr": 123.0,
+          "avg_pace_min_km": "32:41",
+          "elevation_gain_m": 25.0,
+          "training_effect": 0.6000000238418579,
+          "vo2max": null,
+          "calories": 98.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-14": {
+      "date": "2026-08-14",
+      "wellness": {
+        "date": "2026-08-14",
+        "sleep": {
+          "score": 80,
+          "duration_hrs": 8.55,
+          "deep_hrs": 1.73,
+          "rem_hrs": 1.47,
+          "light_hrs": 5.35,
+          "awake_hrs": 0.32
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 102,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 38,
+          "drained": 44
+        },
+        "avg_stress": null,
+        "resting_hr": 53.0
+      },
+      "activities": [
+        {
+          "activity_id": 23978077273,
+          "name": "South Lakeland Running",
+          "type": "running",
+          "distance_km": 1.36,
+          "duration": "10:04",
+          "avg_hr": 134.0,
+          "max_hr": 153.0,
+          "avg_pace_min_km": "7:23",
+          "elevation_gain_m": 35.0,
+          "training_effect": 2.4000000953674316,
+          "vo2max": 44.0,
+          "calories": 104.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.3,
+            "zone_2_mins": 0.4,
+            "zone_3_mins": 3.7,
+            "zone_4_mins": 4.8,
+            "zone_5_mins": 0.7
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:58",
+              "pace_min_km": "6:58",
+              "avg_hr": 133.0,
+              "max_hr": 153.0,
+              "avg_cadence": 165.796875,
+              "elevation_gain": 22.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.364,
+              "duration": "3:06",
+              "pace_min_km": "8:32",
+              "avg_hr": 138.0,
+              "max_hr": 150.0,
+              "avg_cadence": 151.046875,
+              "elevation_gain": 13.0
+            }
+          ]
+        },
+        {
+          "activity_id": 23971816492,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 0.51,
+          "duration": "7:05",
+          "avg_hr": 96.0,
+          "max_hr": 120.0,
+          "avg_pace_min_km": "13:51",
+          "elevation_gain_m": 14.0,
+          "training_effect": 0.5,
+          "vo2max": 44.0,
+          "calories": 42.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-15": {
+      "date": "2026-08-15",
+      "wellness": {
+        "date": "2026-08-15",
+        "sleep": {
+          "score": 80,
+          "duration_hrs": 7.95,
+          "deep_hrs": 1.52,
+          "rem_hrs": 1.75,
+          "light_hrs": 4.68,
+          "awake_hrs": 0.43
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 44,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 44,
+          "drained": 43
+        },
+        "avg_stress": null,
+        "resting_hr": 53.0
+      },
+      "activities": [
+        {
+          "activity_id": 23988256309,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.29,
+          "duration": "39:31",
+          "avg_hr": 83.0,
+          "max_hr": 120.0,
+          "avg_pace_min_km": "30:45",
+          "elevation_gain_m": 30.0,
+          "training_effect": 0.699999988079071,
+          "vo2max": null,
+          "calories": 146.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23982126225,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 0.22,
+          "duration": "5:12",
+          "avg_hr": 83.0,
+          "max_hr": 94.0,
+          "avg_pace_min_km": "23:26",
+          "elevation_gain_m": 0.0,
+          "training_effect": 0.10000000149011612,
+          "vo2max": null,
+          "calories": 20.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-16": {
+      "date": "2026-08-16",
+      "wellness": {
+        "date": "2026-08-16",
+        "sleep": {
+          "score": 76,
+          "duration_hrs": 8.57,
+          "deep_hrs": 1.0,
+          "rem_hrs": 1.18,
+          "light_hrs": 6.38,
+          "awake_hrs": 0.37
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 59,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 54,
+          "drained": 45
+        },
+        "avg_stress": null,
+        "resting_hr": 52.0
+      },
+      "activities": [
+        {
+          "activity_id": 24002894659,
+          "name": "South Lakeland Running",
+          "type": "running",
+          "distance_km": 1.34,
+          "duration": "10:23",
+          "avg_hr": 124.0,
+          "max_hr": 158.0,
+          "avg_pace_min_km": "7:45",
+          "elevation_gain_m": 40.0,
+          "training_effect": 2.0999999046325684,
+          "vo2max": 44.0,
+          "calories": 96.0,
+          "hr_drift_pct": -0.8,
+          "hr_zones": {
+            "zone_1_mins": 0.6,
+            "zone_2_mins": 3.9,
+            "zone_3_mins": 3.7,
+            "zone_4_mins": 1.2,
+            "zone_5_mins": 1.0
+          },
+          "weather": {
+            "temp_c": 13.1,
+            "humidity_pct": 87,
+            "wind_kph": 7.9,
+            "weather_desc": "Drizzle"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:24",
+              "pace_min_km": "7:24",
+              "avg_hr": 117.0,
+              "max_hr": 132.0,
+              "avg_cadence": 162.84375,
+              "elevation_gain": 22.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.341,
+              "duration": "3:00",
+              "pace_min_km": "8:46",
+              "avg_hr": 141.0,
+              "max_hr": 158.0,
+              "avg_cadence": 151.234375,
+              "elevation_gain": 18.0
+            }
+          ]
+        },
+        {
+          "activity_id": 24001105254,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 0.59,
+          "duration": "20:39",
+          "avg_hr": 78.0,
+          "max_hr": 99.0,
+          "avg_pace_min_km": "35:19",
+          "elevation_gain_m": 18.0,
+          "training_effect": 0.20000000298023224,
+          "vo2max": null,
+          "calories": 70.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23998300345,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 0.48,
+          "duration": "7:16",
+          "avg_hr": 87.0,
+          "max_hr": 106.0,
+          "avg_pace_min_km": "15:13",
+          "elevation_gain_m": 12.0,
+          "training_effect": 0.20000000298023224,
+          "vo2max": 44.0,
+          "calories": 34.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23995416283,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 0.54,
+          "duration": "11:42",
+          "avg_hr": 81.0,
+          "max_hr": 104.0,
+          "avg_pace_min_km": "21:35",
+          "elevation_gain_m": 7.0,
+          "training_effect": 0.20000000298023224,
+          "vo2max": 44.0,
+          "calories": 45.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 23994813253,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.0,
+          "duration": "24:03",
+          "avg_hr": 87.0,
+          "max_hr": 123.0,
+          "avg_pace_min_km": "24:03",
+          "elevation_gain_m": 27.0,
+          "training_effect": 0.699999988079071,
+          "vo2max": 44.0,
+          "calories": 102.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-17": {
+      "date": "2026-08-17",
+      "wellness": {
+        "date": "2026-08-17",
+        "sleep": {
+          "score": 87,
+          "duration_hrs": 8.2,
+          "deep_hrs": 1.32,
+          "rem_hrs": 2.23,
+          "light_hrs": 4.65,
+          "awake_hrs": 0.08
+        },
+        "hrv": {
+          "weekly_avg": 29,
+          "last_night": null,
+          "5min_high": 82,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 45,
+          "drained": 47
+        },
+        "avg_stress": null,
+        "resting_hr": 52.0
+      },
+      "activities": [
+        {
+          "activity_id": 24010491257,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 2.75,
+          "duration": "81:16",
+          "avg_hr": 81.0,
+          "max_hr": 125.0,
+          "avg_pace_min_km": "29:36",
+          "elevation_gain_m": 108.0,
+          "training_effect": 0.6000000238418579,
+          "vo2max": 44.0,
+          "calories": 286.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24007334700,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 0.36,
+          "duration": "7:29",
+          "avg_hr": 85.0,
+          "max_hr": 100.0,
+          "avg_pace_min_km": "20:36",
+          "elevation_gain_m": 5.0,
+          "training_effect": 0.10000000149011612,
+          "vo2max": null,
+          "calories": 31.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-18": {
+      "date": "2026-08-18",
+      "wellness": {
+        "date": "2026-08-18",
+        "sleep": {
+          "score": 81,
+          "duration_hrs": 8.42,
+          "deep_hrs": 1.48,
+          "rem_hrs": 1.63,
+          "light_hrs": 5.3,
+          "awake_hrs": 0.22
+        },
+        "hrv": {
+          "weekly_avg": 29,
+          "last_night": null,
+          "5min_high": 38,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 35,
+          "drained": 38
+        },
+        "avg_stress": null,
+        "resting_hr": 54.0
+      },
+      "activities": [
+        {
+          "activity_id": 24027825946,
+          "name": "South Lakeland Running",
+          "type": "running",
+          "distance_km": 1.44,
+          "duration": "12:05",
+          "avg_hr": 124.0,
+          "max_hr": 161.0,
+          "avg_pace_min_km": "8:25",
+          "elevation_gain_m": 41.0,
+          "training_effect": 2.299999952316284,
+          "vo2max": 44.0,
+          "calories": 111.0,
+          "hr_drift_pct": 0.8,
+          "hr_zones": {
+            "zone_1_mins": 1.5,
+            "zone_2_mins": 3.9,
+            "zone_3_mins": 2.5,
+            "zone_4_mins": 3.5,
+            "zone_5_mins": 0.7
+          },
+          "weather": {
+            "temp_c": 14.1,
+            "humidity_pct": 86,
+            "wind_kph": 12.4,
+            "weather_desc": "Overcast"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "8:05",
+              "pace_min_km": "8:05",
+              "avg_hr": 114.0,
+              "max_hr": 138.0,
+              "avg_cadence": 151.671875,
+              "elevation_gain": 23.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.437,
+              "duration": "4:01",
+              "pace_min_km": "9:10",
+              "avg_hr": 145.0,
+              "max_hr": 161.0,
+              "avg_cadence": 131.640625,
+              "elevation_gain": 17.0
+            }
+          ]
+        }
+      ]
+    },
+    "2026-08-19": {
+      "date": "2026-08-19",
+      "wellness": {
+        "date": "2026-08-19",
+        "sleep": {
+          "score": 81,
+          "duration_hrs": 7.77,
+          "deep_hrs": 1.3,
+          "rem_hrs": 1.45,
+          "light_hrs": 5.02,
+          "awake_hrs": 0.28
+        },
+        "hrv": {
+          "weekly_avg": 29,
+          "last_night": null,
+          "5min_high": 70,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 49,
+          "drained": 44
+        },
+        "avg_stress": null,
+        "resting_hr": 52.0
+      },
+      "activities": [
+        {
+          "activity_id": 24038545884,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.05,
+          "duration": "28:29",
+          "avg_hr": 84.0,
+          "max_hr": 134.0,
+          "avg_pace_min_km": "27:01",
+          "elevation_gain_m": 29.0,
+          "training_effect": 0.699999988079071,
+          "vo2max": 44.0,
+          "calories": 111.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-20": {
+      "date": "2026-08-20",
+      "wellness": {
+        "date": "2026-08-20",
+        "sleep": {
+          "score": 79,
+          "duration_hrs": 8.03,
+          "deep_hrs": 1.17,
+          "rem_hrs": 1.5,
+          "light_hrs": 5.37,
+          "awake_hrs": 0.62
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 48,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 39,
+          "drained": 40
+        },
+        "avg_stress": null,
+        "resting_hr": 51.0
+      },
+      "activities": []
+    },
+    "2026-08-21": {
+      "date": "2026-08-21",
+      "wellness": {
+        "date": "2026-08-21",
+        "sleep": {
+          "score": 75,
+          "duration_hrs": 7.95,
+          "deep_hrs": 0.78,
+          "rem_hrs": 0.95,
+          "light_hrs": 6.22,
+          "awake_hrs": 0.75
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 55,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 49,
+          "drained": 51
+        },
+        "avg_stress": null,
+        "resting_hr": 51.0
+      },
+      "activities": [
+        {
+          "activity_id": 24064336384,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 4.02,
+          "duration": "69:59",
+          "avg_hr": 74.0,
+          "max_hr": 118.0,
+          "avg_pace_min_km": "17:24",
+          "elevation_gain_m": 119.0,
+          "training_effect": 0.8999999761581421,
+          "vo2max": 44.0,
+          "calories": 257.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24058916882,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.12,
+          "duration": "23:32",
+          "avg_hr": 86.0,
+          "max_hr": 121.0,
+          "avg_pace_min_km": "21:02",
+          "elevation_gain_m": 31.0,
+          "training_effect": 0.6000000238418579,
+          "vo2max": 44.0,
+          "calories": 103.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-22": {
+      "date": "2026-08-22",
+      "wellness": {
+        "date": "2026-08-22",
+        "sleep": {
+          "score": 85,
+          "duration_hrs": 8.13,
+          "deep_hrs": 2.0,
+          "rem_hrs": 1.8,
+          "light_hrs": 4.33,
+          "awake_hrs": 0.18
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 65,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 45,
+          "drained": 45
+        },
+        "avg_stress": null,
+        "resting_hr": 53.0
+      },
+      "activities": [
+        {
+          "activity_id": 24077057405,
+          "name": "South Lakeland Running",
+          "type": "running",
+          "distance_km": 1.66,
+          "duration": "13:25",
+          "avg_hr": 128.0,
+          "max_hr": 158.0,
+          "avg_pace_min_km": "8:06",
+          "elevation_gain_m": 42.0,
+          "training_effect": 2.5,
+          "vo2max": 44.0,
+          "calories": 130.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.3,
+            "zone_2_mins": 4.5,
+            "zone_3_mins": 3.8,
+            "zone_4_mins": 4.1,
+            "zone_5_mins": 0.6
+          },
+          "weather": {
+            "temp_c": 13.5,
+            "humidity_pct": 81,
+            "wind_kph": 1.2,
+            "weather_desc": "Overcast"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:42",
+              "pace_min_km": "7:42",
+              "avg_hr": 118.0,
+              "max_hr": 136.0,
+              "avg_cadence": 157.015625,
+              "elevation_gain": 15.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.655,
+              "duration": "5:43",
+              "pace_min_km": "8:43",
+              "avg_hr": 142.0,
+              "max_hr": 158.0,
+              "avg_cadence": 141.53125,
+              "elevation_gain": 28.0
+            }
+          ]
+        }
+      ]
+    },
+    "2026-08-23": {
+      "date": "2026-08-23",
+      "wellness": {
+        "date": "2026-08-23",
+        "sleep": {
+          "score": 82,
+          "duration_hrs": 7.13,
+          "deep_hrs": 1.85,
+          "rem_hrs": 1.33,
+          "light_hrs": 3.95,
+          "awake_hrs": 0.37
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 82,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 47,
+          "drained": 54
+        },
+        "avg_stress": null,
+        "resting_hr": 51.0
+      },
+      "activities": [
+        {
+          "activity_id": 24090028260,
+          "name": "South Lakeland Running",
+          "type": "running",
+          "distance_km": 1.57,
+          "duration": "12:30",
+          "avg_hr": 138.0,
+          "max_hr": 162.0,
+          "avg_pace_min_km": "7:57",
+          "elevation_gain_m": 36.0,
+          "training_effect": 2.5999999046325684,
+          "vo2max": 44.0,
+          "calories": 129.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.5,
+            "zone_2_mins": 1.5,
+            "zone_3_mins": 3.4,
+            "zone_4_mins": 5.0,
+            "zone_5_mins": 2.1
+          },
+          "weather": {
+            "temp_c": 14.0,
+            "humidity_pct": 79,
+            "wind_kph": 2.9,
+            "weather_desc": "Clear"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:19",
+              "pace_min_km": "7:19",
+              "avg_hr": 128.0,
+              "max_hr": 149.0,
+              "avg_cadence": 146.921875,
+              "elevation_gain": 10.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.572,
+              "duration": "5:11",
+              "pace_min_km": "9:04",
+              "avg_hr": 151.0,
+              "max_hr": 162.0,
+              "avg_cadence": 142.203125,
+              "elevation_gain": 26.0
+            }
+          ]
+        },
+        {
+          "activity_id": 24083266524,
+          "name": "South Lakeland Running",
+          "type": "running",
+          "distance_km": 0.31,
+          "duration": "2:01",
+          "avg_hr": 108.0,
+          "max_hr": 128.0,
+          "avg_pace_min_km": "6:29",
+          "elevation_gain_m": 3.0,
+          "training_effect": 0.4000000059604645,
+          "vo2max": null,
+          "calories": 16.0,
+          "hr_drift_pct": -0.9,
+          "hr_zones": {
+            "zone_1_mins": 0.4,
+            "zone_2_mins": 0.6,
+            "zone_3_mins": 0.7,
+            "zone_4_mins": 0.0,
+            "zone_5_mins": 0.0
+          },
+          "weather": {
+            "temp_c": 15.5,
+            "humidity_pct": 70,
+            "wind_kph": 3.7,
+            "weather_desc": "Clear"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 0.31,
+              "duration": "2:01",
+              "pace_min_km": "6:29",
+              "avg_hr": 108.0,
+              "max_hr": 128.0,
+              "avg_cadence": 145.234375,
+              "elevation_gain": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    "2026-08-24": {
+      "date": "2026-08-24",
+      "wellness": {
+        "date": "2026-08-24",
+        "sleep": {
+          "score": 75,
+          "duration_hrs": 6.93,
+          "deep_hrs": 1.65,
+          "rem_hrs": 1.2,
+          "light_hrs": 4.08,
+          "awake_hrs": 0.75
+        },
+        "hrv": {
+          "weekly_avg": 27,
+          "last_night": null,
+          "5min_high": 42,
+          "status": "UNBALANCED"
+        },
+        "body_battery": {
+          "charged": 44,
+          "drained": 45
+        },
+        "avg_stress": null,
+        "resting_hr": 52.0
+      },
+      "activities": []
+    },
+    "2026-08-25": {
+      "date": "2026-08-25",
+      "wellness": {
+        "date": "2026-08-25",
+        "sleep": {
+          "score": 71,
+          "duration_hrs": 7.05,
+          "deep_hrs": 0.5,
+          "rem_hrs": 0.7,
+          "light_hrs": 5.85,
+          "awake_hrs": 0.6
+        },
+        "hrv": {
+          "weekly_avg": 27,
+          "last_night": null,
+          "5min_high": 88,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 44,
+          "drained": 52
+        },
+        "avg_stress": null,
+        "resting_hr": 53.0
+      },
+      "activities": [
+        {
+          "activity_id": 24115170346,
+          "name": "South Lakeland Running",
+          "type": "running",
+          "distance_km": 0.54,
+          "duration": "4:11",
+          "avg_hr": 126.0,
+          "max_hr": 149.0,
+          "avg_pace_min_km": "7:44",
+          "elevation_gain_m": 14.0,
+          "training_effect": 1.399999976158142,
+          "vo2max": null,
+          "calories": 39.0,
+          "hr_drift_pct": 0.8,
+          "hr_zones": {
+            "zone_1_mins": 0.1,
+            "zone_2_mins": 1.2,
+            "zone_3_mins": 2.0,
+            "zone_4_mins": 0.9,
+            "zone_5_mins": 0.0
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 0.541,
+              "duration": "4:11",
+              "pace_min_km": "7:44",
+              "avg_hr": 126.0,
+              "max_hr": 149.0,
+              "avg_cadence": 151.453125,
+              "elevation_gain": 14.0
+            }
+          ]
+        },
+        {
+          "activity_id": 24115047991,
+          "name": "South Lakeland Running",
+          "type": "running",
+          "distance_km": 3.33,
+          "duration": "23:47",
+          "avg_hr": 145.0,
+          "max_hr": 170.0,
+          "avg_pace_min_km": "7:09",
+          "elevation_gain_m": 72.0,
+          "training_effect": 3.5999999046325684,
+          "vo2max": 43.0,
+          "calories": 257.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.2,
+            "zone_2_mins": 0.3,
+            "zone_3_mins": 4.0,
+            "zone_4_mins": 13.4,
+            "zone_5_mins": 5.6
+          },
+          "weather": {
+            "temp_c": 15.1,
+            "humidity_pct": 75,
+            "wind_kph": 16.0,
+            "weather_desc": "Partly cloudy"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:20",
+              "pace_min_km": "6:20",
+              "avg_hr": 137.0,
+              "max_hr": 152.0,
+              "avg_cadence": 162.421875,
+              "elevation_gain": 11.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:29",
+              "pace_min_km": "7:29",
+              "avg_hr": 138.0,
+              "max_hr": 148.0,
+              "avg_cadence": 146.875,
+              "elevation_gain": 11.0
+            },
+            {
+              "split_number": 3,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:33",
+              "pace_min_km": "7:33",
+              "avg_hr": 151.0,
+              "max_hr": 170.0,
+              "avg_cadence": 150.171875,
+              "elevation_gain": 36.0
+            },
+            {
+              "split_number": 4,
+              "split_type": "lap",
+              "distance_km": 0.329,
+              "duration": "2:25",
+              "pace_min_km": "7:22",
+              "avg_hr": 163.0,
+              "max_hr": 166.0,
+              "avg_cadence": 153.25,
+              "elevation_gain": 15.0
+            }
+          ]
+        },
+        {
+          "activity_id": 24111811740,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.19,
+          "duration": "39:28",
+          "avg_hr": 94.0,
+          "max_hr": 119.0,
+          "avg_pace_min_km": "33:16",
+          "elevation_gain_m": 32.0,
+          "training_effect": 0.699999988079071,
+          "vo2max": 44.0,
+          "calories": 185.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-26": {
+      "date": "2026-08-26",
+      "wellness": {
+        "date": "2026-08-26",
+        "sleep": {
+          "score": 80,
+          "duration_hrs": 7.75,
+          "deep_hrs": 0.67,
+          "rem_hrs": 1.32,
+          "light_hrs": 5.77,
+          "awake_hrs": 0.05
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 93,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 59,
+          "drained": 48
+        },
+        "avg_stress": null,
+        "resting_hr": 51.0
+      },
+      "activities": [
+        {
+          "activity_id": 24127890729,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 0.48,
+          "duration": "11:43",
+          "avg_hr": 99.0,
+          "max_hr": 111.0,
+          "avg_pace_min_km": "24:35",
+          "elevation_gain_m": 1.0,
+          "training_effect": 0.8999999761581421,
+          "vo2max": null,
+          "calories": 65.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-27": {
+      "date": "2026-08-27",
+      "wellness": {
+        "date": "2026-08-27",
+        "sleep": {
+          "score": 84,
+          "duration_hrs": 8.25,
+          "deep_hrs": 2.27,
+          "rem_hrs": 2.0,
+          "light_hrs": 3.98,
+          "awake_hrs": 0.37
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 41,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 42,
+          "drained": 39
+        },
+        "avg_stress": null,
+        "resting_hr": 52.0
+      },
+      "activities": [
+        {
+          "activity_id": 24137161133,
+          "name": "South Lakeland Running",
+          "type": "running",
+          "distance_km": 1.7,
+          "duration": "13:05",
+          "avg_hr": 138.0,
+          "max_hr": 162.0,
+          "avg_pace_min_km": "7:43",
+          "elevation_gain_m": 42.0,
+          "training_effect": 2.799999952316284,
+          "vo2max": 43.0,
+          "calories": 135.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.4,
+            "zone_2_mins": 1.9,
+            "zone_3_mins": 3.9,
+            "zone_4_mins": 4.0,
+            "zone_5_mins": 2.9
+          },
+          "weather": {
+            "temp_c": 18.2,
+            "humidity_pct": 85,
+            "wind_kph": 13.6,
+            "weather_desc": "Drizzle"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:22",
+              "pace_min_km": "7:22",
+              "avg_hr": 126.0,
+              "max_hr": 148.0,
+              "avg_cadence": 150.4375,
+              "elevation_gain": 10.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.698,
+              "duration": "5:43",
+              "pace_min_km": "8:12",
+              "avg_hr": 153.0,
+              "max_hr": 162.0,
+              "avg_cadence": 145.734375,
+              "elevation_gain": 32.0
+            }
+          ]
+        }
+      ]
+    },
+    "2026-08-28": {
+      "date": "2026-08-28",
+      "wellness": {
+        "date": "2026-08-28",
+        "sleep": {
+          "score": 78,
+          "duration_hrs": 7.08,
+          "deep_hrs": 1.07,
+          "rem_hrs": 1.32,
+          "light_hrs": 4.7,
+          "awake_hrs": 0.43
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 102,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 51,
+          "drained": 46
+        },
+        "avg_stress": null,
+        "resting_hr": 52.0
+      },
+      "activities": [
+        {
+          "activity_id": 24146404059,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.48,
+          "duration": "40:16",
+          "avg_hr": 88.0,
+          "max_hr": 130.0,
+          "avg_pace_min_km": "27:06",
+          "elevation_gain_m": 47.0,
+          "training_effect": 0.8999999761581421,
+          "vo2max": 43.0,
+          "calories": 169.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-29": {
+      "date": "2026-08-29",
+      "wellness": {
+        "date": "2026-08-29",
+        "sleep": {
+          "score": 78,
+          "duration_hrs": 7.87,
+          "deep_hrs": 1.3,
+          "rem_hrs": 1.62,
+          "light_hrs": 4.95,
+          "awake_hrs": 0.47
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 64,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 34,
+          "drained": 39
+        },
+        "avg_stress": null,
+        "resting_hr": 54.0
+      },
+      "activities": [
+        {
+          "activity_id": 24162465940,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.01,
+          "duration": "39:16",
+          "avg_hr": 90.0,
+          "max_hr": 137.0,
+          "avg_pace_min_km": "38:51",
+          "elevation_gain_m": 29.0,
+          "training_effect": 1.2999999523162842,
+          "vo2max": 43.0,
+          "calories": 166.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24156756503,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 0.82,
+          "duration": "27:07",
+          "avg_hr": 93.0,
+          "max_hr": 136.0,
+          "avg_pace_min_km": "32:52",
+          "elevation_gain_m": 28.0,
+          "training_effect": 1.0,
+          "vo2max": 43.0,
+          "calories": 124.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-30": {
+      "date": "2026-08-30",
+      "wellness": {
+        "date": "2026-08-30",
+        "sleep": {
+          "score": 79,
+          "duration_hrs": 8.02,
+          "deep_hrs": 0.9,
+          "rem_hrs": 1.77,
+          "light_hrs": 5.35,
+          "awake_hrs": 0.48
+        },
+        "hrv": {
+          "weekly_avg": 29,
+          "last_night": null,
+          "5min_high": 50,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 40,
+          "drained": 52
+        },
+        "avg_stress": null,
+        "resting_hr": 54.0
+      },
+      "activities": [
+        {
+          "activity_id": 24176439519,
+          "name": "South Lakeland Running",
+          "type": "running",
+          "distance_km": 1.46,
+          "duration": "11:02",
+          "avg_hr": 137.0,
+          "max_hr": 166.0,
+          "avg_pace_min_km": "7:34",
+          "elevation_gain_m": 36.0,
+          "training_effect": 2.5999999046325684,
+          "vo2max": 43.0,
+          "calories": 112.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 1.0,
+            "zone_2_mins": 1.5,
+            "zone_3_mins": 1.3,
+            "zone_4_mins": 4.8,
+            "zone_5_mins": 2.4
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:59",
+              "pace_min_km": "6:59",
+              "avg_hr": 127.0,
+              "max_hr": 151.0,
+              "avg_cadence": 156.28125,
+              "elevation_gain": 8.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.459,
+              "duration": "4:02",
+              "pace_min_km": "8:49",
+              "avg_hr": 153.0,
+              "max_hr": 166.0,
+              "avg_cadence": 128.453125,
+              "elevation_gain": 28.0
+            }
+          ]
+        },
+        {
+          "activity_id": 24169473219,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 0.9,
+          "duration": "30:01",
+          "avg_hr": 92.0,
+          "max_hr": 140.0,
+          "avg_pace_min_km": "33:28",
+          "elevation_gain_m": 32.0,
+          "training_effect": 1.5,
+          "vo2max": null,
+          "calories": 137.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-08-31": {
+      "date": "2026-08-31",
+      "wellness": {
+        "date": "2026-08-31",
+        "sleep": {
+          "score": 77,
+          "duration_hrs": 6.72,
+          "deep_hrs": 2.43,
+          "rem_hrs": 2.0,
+          "light_hrs": 2.28,
+          "awake_hrs": 0.15
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 35,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 32,
+          "drained": 35
+        },
+        "avg_stress": null,
+        "resting_hr": 55.0
+      },
+      "activities": [
+        {
+          "activity_id": 24186088991,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 0.82,
+          "duration": "19:56",
+          "avg_hr": 70.0,
+          "max_hr": 90.0,
+          "avg_pace_min_km": "24:11",
+          "elevation_gain_m": 28.0,
+          "training_effect": 0.10000000149011612,
+          "vo2max": null,
+          "calories": 54.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24184897898,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.62,
+          "duration": "73:31",
+          "avg_hr": 92.0,
+          "max_hr": 142.0,
+          "avg_pace_min_km": "45:25",
+          "elevation_gain_m": 48.0,
+          "training_effect": 2.0,
+          "vo2max": null,
+          "calories": 316.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24182124616,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.1,
+          "duration": "21:41",
+          "avg_hr": 88.0,
+          "max_hr": 125.0,
+          "avg_pace_min_km": "19:38",
+          "elevation_gain_m": 42.0,
+          "training_effect": 0.800000011920929,
+          "vo2max": 43.0,
+          "calories": 99.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-09-01": {
+      "date": "2026-09-01",
+      "wellness": {
+        "date": "2026-09-01",
+        "sleep": {
+          "score": 82,
+          "duration_hrs": 7.68,
+          "deep_hrs": 1.47,
+          "rem_hrs": 1.2,
+          "light_hrs": 5.02,
+          "awake_hrs": 0.13
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 53,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 47,
+          "drained": 47
+        },
+        "avg_stress": null,
+        "resting_hr": 53.0
+      },
+      "activities": [
+        {
+          "activity_id": 24193061473,
+          "name": "South Lakeland Running",
+          "type": "running",
+          "distance_km": 1.35,
+          "duration": "10:14",
+          "avg_hr": 142.0,
+          "max_hr": 164.0,
+          "avg_pace_min_km": "7:34",
+          "elevation_gain_m": 45.0,
+          "training_effect": 2.5999999046325684,
+          "vo2max": 43.0,
+          "calories": 107.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.3,
+            "zone_2_mins": 0.7,
+            "zone_3_mins": 0.6,
+            "zone_4_mins": 6.7,
+            "zone_5_mins": 1.7
+          },
+          "weather": {
+            "temp_c": 12.7,
+            "humidity_pct": 92,
+            "wind_kph": 20.2,
+            "weather_desc": "Drizzle"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:04",
+              "pace_min_km": "7:04",
+              "avg_hr": 136.0,
+              "max_hr": 155.0,
+              "avg_cadence": 150.609375,
+              "elevation_gain": 18.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.354,
+              "duration": "3:11",
+              "pace_min_km": "8:59",
+              "avg_hr": 155.0,
+              "max_hr": 164.0,
+              "avg_cadence": 144.59375,
+              "elevation_gain": 27.0
+            }
+          ]
+        }
+      ]
+    },
+    "2026-09-02": {
+      "date": "2026-09-02",
+      "wellness": {
+        "date": "2026-09-02",
+        "sleep": {
+          "score": 75,
+          "duration_hrs": 6.77,
+          "deep_hrs": 1.73,
+          "rem_hrs": 0.95,
+          "light_hrs": 4.08,
+          "awake_hrs": 0.2
+        },
+        "hrv": {
+          "weekly_avg": 27,
+          "last_night": null,
+          "5min_high": 34,
+          "status": "UNBALANCED"
+        },
+        "body_battery": {
+          "charged": 41,
+          "drained": 29
+        },
+        "avg_stress": null,
+        "resting_hr": 56.0
+      },
+      "activities": [
+        {
+          "activity_id": 24216581449,
+          "name": "Kensington and Chelsea Walking",
+          "type": "walking",
+          "distance_km": 0.5,
+          "duration": "5:22",
+          "avg_hr": 95.0,
+          "max_hr": 100.0,
+          "avg_pace_min_km": "10:50",
+          "elevation_gain_m": 0.0,
+          "training_effect": 0.30000001192092896,
+          "vo2max": 43.0,
+          "calories": 31.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24216496749,
+          "name": "Kensington and Chelsea Walking",
+          "type": "walking",
+          "distance_km": 1.44,
+          "duration": "6:56",
+          "avg_hr": 78.0,
+          "max_hr": 92.0,
+          "avg_pace_min_km": "4:49",
+          "elevation_gain_m": 2.0,
+          "training_effect": 0.20000000298023224,
+          "vo2max": null,
+          "calories": 27.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24216496687,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 2.19,
+          "duration": "11:34",
+          "avg_hr": 100.0,
+          "max_hr": 121.0,
+          "avg_pace_min_km": "5:17",
+          "elevation_gain_m": 11.0,
+          "training_effect": 1.0,
+          "vo2max": null,
+          "calories": 71.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24208844583,
+          "name": "Kensington and Chelsea Walking",
+          "type": "walking",
+          "distance_km": 0.91,
+          "duration": "16:08",
+          "avg_hr": 89.0,
+          "max_hr": 113.0,
+          "avg_pace_min_km": "17:40",
+          "elevation_gain_m": 3.0,
+          "training_effect": 0.5,
+          "vo2max": 43.0,
+          "calories": 74.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-09-03": {
+      "date": "2026-09-03",
+      "wellness": {
+        "date": "2026-09-03",
+        "sleep": {
+          "score": 82,
+          "duration_hrs": 6.93,
+          "deep_hrs": 1.03,
+          "rem_hrs": 1.05,
+          "light_hrs": 4.85,
+          "awake_hrs": 0.13
+        },
+        "hrv": {
+          "weekly_avg": 27,
+          "last_night": null,
+          "5min_high": 68,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 61,
+          "drained": 61
+        },
+        "avg_stress": null,
+        "resting_hr": 53.0
+      },
+      "activities": [
+        {
+          "activity_id": 24226041280,
+          "name": "Kensington and Chelsea Running",
+          "type": "running",
+          "distance_km": 2.53,
+          "duration": "14:07",
+          "avg_hr": 161.0,
+          "max_hr": 168.0,
+          "avg_pace_min_km": "5:35",
+          "elevation_gain_m": 12.0,
+          "training_effect": 3.9000000953674316,
+          "vo2max": 43.0,
+          "calories": 172.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.0,
+            "zone_2_mins": 0.0,
+            "zone_3_mins": 0.0,
+            "zone_4_mins": 1.8,
+            "zone_5_mins": 12.3
+          },
+          "weather": {
+            "temp_c": 24.0,
+            "humidity_pct": 65,
+            "wind_kph": 17.6,
+            "weather_desc": "Partly cloudy"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:22",
+              "pace_min_km": "5:22",
+              "avg_hr": 157.0,
+              "max_hr": 164.0,
+              "avg_cadence": 173.046875,
+              "elevation_gain": 8.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:47",
+              "pace_min_km": "5:47",
+              "avg_hr": 164.0,
+              "max_hr": 168.0,
+              "avg_cadence": 164.578125,
+              "elevation_gain": 5.0
+            },
+            {
+              "split_number": 3,
+              "split_type": "lap",
+              "distance_km": 0.528,
+              "duration": "2:59",
+              "pace_min_km": "5:39",
+              "avg_hr": 160.0,
+              "max_hr": 165.0,
+              "avg_cadence": 177.28125,
+              "elevation_gain": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    "2026-09-04": {
+      "date": "2026-09-04",
+      "wellness": {
+        "date": "2026-09-04",
+        "sleep": {
+          "score": 90,
+          "duration_hrs": 7.95,
+          "deep_hrs": 1.67,
+          "rem_hrs": 1.48,
+          "light_hrs": 4.8,
+          "awake_hrs": 0.05
+        },
+        "hrv": {
+          "weekly_avg": 27,
+          "last_night": null,
+          "5min_high": 59,
+          "status": "UNBALANCED"
+        },
+        "body_battery": {
+          "charged": 68,
+          "drained": 57
+        },
+        "avg_stress": null,
+        "resting_hr": 49.0
+      },
+      "activities": [
+        {
+          "activity_id": 24237116089,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.23,
+          "duration": "33:56",
+          "avg_hr": 80.0,
+          "max_hr": 126.0,
+          "avg_pace_min_km": "27:35",
+          "elevation_gain_m": 29.0,
+          "training_effect": 0.699999988079071,
+          "vo2max": 43.0,
+          "calories": 112.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-09-05": {
+      "date": "2026-09-05",
+      "wellness": {
+        "date": "2026-09-05",
+        "sleep": {
+          "score": 80,
+          "duration_hrs": 8.53,
+          "deep_hrs": 1.12,
+          "rem_hrs": 1.18,
+          "light_hrs": 6.23,
+          "awake_hrs": 0.37
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 53,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 50,
+          "drained": 58
+        },
+        "avg_stress": null,
+        "resting_hr": 53.0
+      },
+      "activities": [
+        {
+          "activity_id": 24244262571,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 1.06,
+          "duration": "33:32",
+          "avg_hr": 97.0,
+          "max_hr": 142.0,
+          "avg_pace_min_km": "31:34",
+          "elevation_gain_m": 35.0,
+          "training_effect": 1.2000000476837158,
+          "vo2max": 43.0,
+          "calories": 159.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-09-06": {
+      "date": "2026-09-06",
+      "wellness": {
+        "date": "2026-09-06",
+        "sleep": {
+          "score": 81,
+          "duration_hrs": 8.33,
+          "deep_hrs": 0.65,
+          "rem_hrs": 1.77,
+          "light_hrs": 5.92,
+          "awake_hrs": 0.3
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 53,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 50,
+          "drained": 44
+        },
+        "avg_stress": null,
+        "resting_hr": 54.0
+      },
+      "activities": [
+        {
+          "activity_id": 24262315080,
+          "name": "South Lakeland Running",
+          "type": "running",
+          "distance_km": 9.08,
+          "duration": "63:15",
+          "avg_hr": 154.0,
+          "max_hr": 171.0,
+          "avg_pace_min_km": "6:58",
+          "elevation_gain_m": 204.0,
+          "training_effect": 5.0,
+          "vo2max": 42.0,
+          "calories": 686.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.4,
+            "zone_2_mins": 0.4,
+            "zone_3_mins": 4.2,
+            "zone_4_mins": 21.2,
+            "zone_5_mins": 36.8
+          },
+          "weather": {
+            "temp_c": 18.4,
+            "humidity_pct": 77,
+            "wind_kph": 23.9,
+            "weather_desc": "Overcast"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:29",
+              "pace_min_km": "6:29",
+              "avg_hr": 130.0,
+              "max_hr": 147.0,
+              "avg_cadence": 156.3125,
+              "elevation_gain": 13.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:32",
+              "pace_min_km": "6:32",
+              "avg_hr": 154.0,
+              "max_hr": 161.0,
+              "avg_cadence": 166.640625,
+              "elevation_gain": 27.0
+            },
+            {
+              "split_number": 3,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:04",
+              "pace_min_km": "7:04",
+              "avg_hr": 159.0,
+              "max_hr": 163.0,
+              "avg_cadence": 169.625,
+              "elevation_gain": 39.0
+            },
+            {
+              "split_number": 4,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:24",
+              "pace_min_km": "7:24",
+              "avg_hr": 160.0,
+              "max_hr": 170.0,
+              "avg_cadence": 166.140625,
+              "elevation_gain": 42.0
+            },
+            {
+              "split_number": 5,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:17",
+              "pace_min_km": "7:17",
+              "avg_hr": 149.0,
+              "max_hr": 166.0,
+              "avg_cadence": 159.171875,
+              "elevation_gain": 22.0
+            },
+            {
+              "split_number": 6,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:29",
+              "pace_min_km": "7:29",
+              "avg_hr": 154.0,
+              "max_hr": 167.0,
+              "avg_cadence": 155.953125,
+              "elevation_gain": 28.0
+            },
+            {
+              "split_number": 7,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:37",
+              "pace_min_km": "6:37",
+              "avg_hr": 154.0,
+              "max_hr": 161.0,
+              "avg_cadence": 170.5,
+              "elevation_gain": 5.0
+            },
+            {
+              "split_number": 8,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:39",
+              "pace_min_km": "6:39",
+              "avg_hr": 159.0,
+              "max_hr": 165.0,
+              "avg_cadence": 172.984375,
+              "elevation_gain": 8.0
+            },
+            {
+              "split_number": 9,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:03",
+              "pace_min_km": "7:03",
+              "avg_hr": 163.0,
+              "max_hr": 171.0,
+              "avg_cadence": 170.953125,
+              "elevation_gain": 20.0
+            },
+            {
+              "split_number": 10,
+              "split_type": "lap",
+              "distance_km": 0.075,
+              "duration": "0:42",
+              "pace_min_km": "9:19",
+              "avg_hr": 162.0,
+              "max_hr": 164.0,
+              "avg_cadence": 155.328125,
+              "elevation_gain": 0.0
+            }
+          ]
+        }
+      ]
     }
   }
 }
