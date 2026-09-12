@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-09-06",
-    "total_days": 417,
+    "updated_at": "2026-09-12",
+    "total_days": 423,
     "first_date": "2025-07-17",
-    "last_date": "2026-09-06"
+    "last_date": "2026-09-12"
   },
   "days": {
     "2025-07-17": {
@@ -35848,8 +35848,8 @@
           "status": "BALANCED"
         },
         "body_battery": {
-          "charged": 50,
-          "drained": 44
+          "charged": 54,
+          "drained": 50
         },
         "avg_stress": null,
         "resting_hr": 54.0
@@ -35878,8 +35878,8 @@
           },
           "weather": {
             "temp_c": 18.4,
-            "humidity_pct": 77,
-            "wind_kph": 23.9,
+            "humidity_pct": 73,
+            "wind_kph": 22.7,
             "weather_desc": "Overcast"
           },
           "splits": [
@@ -35994,6 +35994,730 @@
               "elevation_gain": 0.0
             }
           ]
+        }
+      ]
+    },
+    "2026-09-07": {
+      "date": "2026-09-07",
+      "wellness": {
+        "date": "2026-09-07",
+        "sleep": {
+          "score": 84,
+          "duration_hrs": 8.85,
+          "deep_hrs": 1.12,
+          "rem_hrs": 1.72,
+          "light_hrs": 6.02,
+          "awake_hrs": 0.18
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 49,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 61,
+          "drained": 57
+        },
+        "avg_stress": null,
+        "resting_hr": 52.0
+      },
+      "activities": [
+        {
+          "activity_id": 24273905028,
+          "name": "South Lakeland Walking",
+          "type": "walking",
+          "distance_km": 0.79,
+          "duration": "24:41",
+          "avg_hr": 104.0,
+          "max_hr": 119.0,
+          "avg_pace_min_km": "31:09",
+          "elevation_gain_m": 10.0,
+          "training_effect": 1.2000000476837158,
+          "vo2max": null,
+          "calories": 139.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-09-08": {
+      "date": "2026-09-08",
+      "wellness": {
+        "date": "2026-09-08",
+        "sleep": {
+          "score": 86,
+          "duration_hrs": 8.82,
+          "deep_hrs": 1.55,
+          "rem_hrs": 2.33,
+          "light_hrs": 4.93,
+          "awake_hrs": 0.33
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 35,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 48,
+          "drained": 35
+        },
+        "avg_stress": null,
+        "resting_hr": 54.0
+      },
+      "activities": []
+    },
+    "2026-09-09": {
+      "date": "2026-09-09",
+      "wellness": {
+        "date": "2026-09-09",
+        "sleep": {
+          "score": 59,
+          "duration_hrs": 7.5,
+          "deep_hrs": 0.6,
+          "rem_hrs": 0.43,
+          "light_hrs": 6.47,
+          "awake_hrs": 0.9
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 54,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 55,
+          "drained": 38
+        },
+        "avg_stress": null,
+        "resting_hr": 52.0
+      },
+      "activities": [
+        {
+          "activity_id": 24301641498,
+          "name": "Kensington and Chelsea Walking",
+          "type": "walking",
+          "distance_km": 0.62,
+          "duration": "6:16",
+          "avg_hr": 101.0,
+          "max_hr": 106.0,
+          "avg_pace_min_km": "10:04",
+          "elevation_gain_m": 1.0,
+          "training_effect": 0.4000000059604645,
+          "vo2max": 42.0,
+          "calories": 37.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24299855329,
+          "name": "Kensington and Chelsea Walking",
+          "type": "walking",
+          "distance_km": 0.74,
+          "duration": "7:46",
+          "avg_hr": 108.0,
+          "max_hr": 114.0,
+          "avg_pace_min_km": "10:34",
+          "elevation_gain_m": 0.0,
+          "training_effect": 0.5,
+          "vo2max": 42.0,
+          "calories": 47.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24298524870,
+          "name": "Kensington and Chelsea Walking",
+          "type": "walking",
+          "distance_km": 0.63,
+          "duration": "6:14",
+          "avg_hr": 104.0,
+          "max_hr": 114.0,
+          "avg_pace_min_km": "9:56",
+          "elevation_gain_m": 1.0,
+          "training_effect": 0.5,
+          "vo2max": 42.0,
+          "calories": 39.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24293824025,
+          "name": "Camden Walking",
+          "type": "walking",
+          "distance_km": 0.94,
+          "duration": "19:34",
+          "avg_hr": 89.0,
+          "max_hr": 138.0,
+          "avg_pace_min_km": "20:42",
+          "elevation_gain_m": 29.0,
+          "training_effect": 1.0,
+          "vo2max": null,
+          "calories": 82.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24293576279,
+          "name": "Kensington and Chelsea Walking",
+          "type": "walking",
+          "distance_km": 0.73,
+          "duration": "7:37",
+          "avg_hr": 101.0,
+          "max_hr": 111.0,
+          "avg_pace_min_km": "10:27",
+          "elevation_gain_m": 0.0,
+          "training_effect": 0.5,
+          "vo2max": 42.0,
+          "calories": 45.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-09-10": {
+      "date": "2026-09-10",
+      "wellness": {
+        "date": "2026-09-10",
+        "sleep": {
+          "score": 86,
+          "duration_hrs": 8.32,
+          "deep_hrs": 1.32,
+          "rem_hrs": 1.27,
+          "light_hrs": 5.73,
+          "awake_hrs": 0.23
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 59,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 55,
+          "drained": 60
+        },
+        "avg_stress": null,
+        "resting_hr": 50.0
+      },
+      "activities": [
+        {
+          "activity_id": 24314532895,
+          "name": "City of Westminster Cycling",
+          "type": "cycling",
+          "distance_km": 3.3,
+          "duration": "23:40",
+          "avg_hr": 79.0,
+          "max_hr": 96.0,
+          "avg_pace_min_km": "7:11",
+          "elevation_gain_m": 5.0,
+          "training_effect": 0.20000000298023224,
+          "vo2max": null,
+          "calories": 75.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24312581715,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 2.24,
+          "duration": "10:56",
+          "avg_hr": 92.0,
+          "max_hr": 106.0,
+          "avg_pace_min_km": "4:53",
+          "elevation_gain_m": 20.0,
+          "training_effect": 0.4000000059604645,
+          "vo2max": null,
+          "calories": 52.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24311450087,
+          "name": "Kensington and Chelsea Walking",
+          "type": "walking",
+          "distance_km": 0.67,
+          "duration": "6:52",
+          "avg_hr": 108.0,
+          "max_hr": 111.0,
+          "avg_pace_min_km": "10:17",
+          "elevation_gain_m": 1.0,
+          "training_effect": 0.6000000238418579,
+          "vo2max": 42.0,
+          "calories": 42.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24306090416,
+          "name": "Kensington and Chelsea Walking",
+          "type": "walking",
+          "distance_km": 0.89,
+          "duration": "9:32",
+          "avg_hr": 95.0,
+          "max_hr": 101.0,
+          "avg_pace_min_km": "10:41",
+          "elevation_gain_m": 0.0,
+          "training_effect": 0.5,
+          "vo2max": 42.0,
+          "calories": 53.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-09-11": {
+      "date": "2026-09-11",
+      "wellness": {
+        "date": "2026-09-11",
+        "sleep": {
+          "score": 88,
+          "duration_hrs": 7.93,
+          "deep_hrs": 1.15,
+          "rem_hrs": 1.62,
+          "light_hrs": 5.17,
+          "awake_hrs": 0.07
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 44,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 59,
+          "drained": 55
+        },
+        "avg_stress": null,
+        "resting_hr": 50.0
+      },
+      "activities": [
+        {
+          "activity_id": 24325617814,
+          "name": "City of Westminster Cycling",
+          "type": "cycling",
+          "distance_km": 2.37,
+          "duration": "12:54",
+          "avg_hr": 86.0,
+          "max_hr": 110.0,
+          "avg_pace_min_km": "5:27",
+          "elevation_gain_m": 8.0,
+          "training_effect": 0.30000001192092896,
+          "vo2max": null,
+          "calories": 53.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24324439820,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 2.38,
+          "duration": "13:37",
+          "avg_hr": 80.0,
+          "max_hr": 108.0,
+          "avg_pace_min_km": "5:43",
+          "elevation_gain_m": 7.0,
+          "training_effect": 0.20000000298023224,
+          "vo2max": null,
+          "calories": 46.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        },
+        {
+          "activity_id": 24324046525,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 0.52,
+          "duration": "2:16",
+          "avg_hr": 86.0,
+          "max_hr": 95.0,
+          "avg_pace_min_km": "4:19",
+          "elevation_gain_m": 2.0,
+          "training_effect": 0.0,
+          "vo2max": null,
+          "calories": 9.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-09-12": {
+      "date": "2026-09-12",
+      "wellness": {
+        "date": "2026-09-12",
+        "sleep": {
+          "score": 88,
+          "duration_hrs": 8.67,
+          "deep_hrs": 1.08,
+          "rem_hrs": 1.85,
+          "light_hrs": 5.73,
+          "awake_hrs": 0.13
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 46,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 48,
+          "drained": 41
+        },
+        "avg_stress": null,
+        "resting_hr": 50.0
+      },
+      "activities": [
+        {
+          "activity_id": 24332185898,
+          "name": "Wandsworth - Base",
+          "type": "running",
+          "distance_km": 10.1,
+          "duration": "63:19",
+          "avg_hr": 152.0,
+          "max_hr": 177.0,
+          "avg_pace_min_km": "6:16",
+          "elevation_gain_m": 10.0,
+          "training_effect": 5.0,
+          "vo2max": 42.0,
+          "calories": 699.0,
+          "hr_drift_pct": 0.0,
+          "hr_zones": {
+            "zone_1_mins": 0.3,
+            "zone_2_mins": 0.5,
+            "zone_3_mins": 2.0,
+            "zone_4_mins": 27.5,
+            "zone_5_mins": 32.6
+          },
+          "weather": {
+            "temp_c": 18.0,
+            "humidity_pct": 68,
+            "wind_kph": 14.3,
+            "weather_desc": "Partly cloudy"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:19",
+              "pace_min_km": "6:19",
+              "avg_hr": 128.0,
+              "max_hr": 140.0,
+              "avg_cadence": 165.296875,
+              "elevation_gain": 1.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:22",
+              "pace_min_km": "6:22",
+              "avg_hr": 144.0,
+              "max_hr": 147.0,
+              "avg_cadence": 168.609375,
+              "elevation_gain": 0.0
+            },
+            {
+              "split_number": 3,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:29",
+              "pace_min_km": "6:29",
+              "avg_hr": 144.0,
+              "max_hr": 150.0,
+              "avg_cadence": 169.921875,
+              "elevation_gain": 1.0
+            },
+            {
+              "split_number": 4,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:21",
+              "pace_min_km": "6:21",
+              "avg_hr": 150.0,
+              "max_hr": 152.0,
+              "avg_cadence": 170.375,
+              "elevation_gain": 2.0
+            },
+            {
+              "split_number": 5,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:17",
+              "pace_min_km": "6:17",
+              "avg_hr": 152.0,
+              "max_hr": 155.0,
+              "avg_cadence": 170.859375,
+              "elevation_gain": 1.0
+            },
+            {
+              "split_number": 6,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:17",
+              "pace_min_km": "6:17",
+              "avg_hr": 156.0,
+              "max_hr": 159.0,
+              "avg_cadence": 170.8125,
+              "elevation_gain": 1.0
+            },
+            {
+              "split_number": 7,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:17",
+              "pace_min_km": "6:17",
+              "avg_hr": 157.0,
+              "max_hr": 159.0,
+              "avg_cadence": 170.125,
+              "elevation_gain": 0.0
+            },
+            {
+              "split_number": 8,
+              "split_type": "lap",
+              "distance_km": 0.26,
+              "duration": "1:38",
+              "pace_min_km": "6:16",
+              "avg_hr": 157.0,
+              "max_hr": 158.0,
+              "avg_cadence": 171.3125,
+              "elevation_gain": 0.0
+            },
+            {
+              "split_number": 9,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:17",
+              "pace_min_km": "6:17",
+              "avg_hr": 159.0,
+              "max_hr": 162.0,
+              "avg_cadence": 170.90625,
+              "elevation_gain": 0.0
+            },
+            {
+              "split_number": 10,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:20",
+              "pace_min_km": "6:20",
+              "avg_hr": 159.0,
+              "max_hr": 161.0,
+              "avg_cadence": 170.9375,
+              "elevation_gain": 2.0
+            },
+            {
+              "split_number": 11,
+              "split_type": "lap",
+              "distance_km": 0.845,
+              "duration": "4:42",
+              "pace_min_km": "5:34",
+              "avg_hr": 170.0,
+              "max_hr": 177.0,
+              "avg_cadence": 172.609375,
+              "elevation_gain": 1.0
+            }
+          ]
+        },
+        {
+          "activity_id": 24330583403,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 2.65,
+          "duration": "9:55",
+          "avg_hr": 98.0,
+          "max_hr": 121.0,
+          "avg_pace_min_km": "3:45",
+          "elevation_gain_m": 11.0,
+          "training_effect": 0.699999988079071,
+          "vo2max": null,
+          "calories": 57.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
         }
       ]
     }
