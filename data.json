@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at": "2026-09-12",
-    "total_days": 423,
+    "updated_at": "2026-09-20",
+    "total_days": 431,
     "first_date": "2025-07-17",
-    "last_date": "2026-09-12"
+    "last_date": "2026-09-20"
   },
   "days": {
     "2025-07-17": {
@@ -36720,6 +36720,380 @@
           "splits": []
         }
       ]
+    },
+    "2026-09-13": {
+      "date": "2026-09-13",
+      "wellness": {
+        "date": "2026-09-13",
+        "sleep": {
+          "score": 74,
+          "duration_hrs": 8.9,
+          "deep_hrs": 1.13,
+          "rem_hrs": 1.13,
+          "light_hrs": 6.63,
+          "awake_hrs": 0.7
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 48,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 43,
+          "drained": 38
+        },
+        "avg_stress": null,
+        "resting_hr": 52.0
+      },
+      "activities": []
+    },
+    "2026-09-14": {
+      "date": "2026-09-14",
+      "wellness": {
+        "date": "2026-09-14",
+        "sleep": {
+          "score": 71,
+          "duration_hrs": 8.22,
+          "deep_hrs": 0.72,
+          "rem_hrs": 1.0,
+          "light_hrs": 6.5,
+          "awake_hrs": 1.02
+        },
+        "hrv": {
+          "weekly_avg": 28,
+          "last_night": null,
+          "5min_high": 76,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 44,
+          "drained": 44
+        },
+        "avg_stress": null,
+        "resting_hr": 51.0
+      },
+      "activities": [
+        {
+          "activity_id": 24361170369,
+          "name": "Kensington and Chelsea Cycling",
+          "type": "cycling",
+          "distance_km": 1.41,
+          "duration": "9:53",
+          "avg_hr": 78.0,
+          "max_hr": 111.0,
+          "avg_pace_min_km": "7:00",
+          "elevation_gain_m": 4.0,
+          "training_effect": 0.30000001192092896,
+          "vo2max": null,
+          "calories": 31.0,
+          "hr_drift_pct": null,
+          "hr_zones": {
+            "zone_1_mins": null,
+            "zone_2_mins": null,
+            "zone_3_mins": null,
+            "zone_4_mins": null,
+            "zone_5_mins": null
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": []
+        }
+      ]
+    },
+    "2026-09-15": {
+      "date": "2026-09-15",
+      "wellness": {
+        "date": "2026-09-15",
+        "sleep": {
+          "score": 79,
+          "duration_hrs": 7.28,
+          "deep_hrs": 1.42,
+          "rem_hrs": 1.1,
+          "light_hrs": 4.77,
+          "awake_hrs": 0.37
+        },
+        "hrv": {
+          "weekly_avg": 29,
+          "last_night": null,
+          "5min_high": 53,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 35,
+          "drained": 52
+        },
+        "avg_stress": null,
+        "resting_hr": 53.0
+      },
+      "activities": [
+        {
+          "activity_id": 24375050367,
+          "name": "Kensington and Chelsea Running",
+          "type": "running",
+          "distance_km": 1.8,
+          "duration": "10:02",
+          "avg_hr": 154.0,
+          "max_hr": 167.0,
+          "avg_pace_min_km": "5:34",
+          "elevation_gain_m": 4.0,
+          "training_effect": 3.0,
+          "vo2max": 42.0,
+          "calories": 114.0,
+          "hr_drift_pct": 0.6,
+          "hr_zones": {
+            "zone_1_mins": 0.4,
+            "zone_2_mins": 0.3,
+            "zone_3_mins": 0.5,
+            "zone_4_mins": 0.8,
+            "zone_5_mins": 7.9
+          },
+          "weather": {
+            "temp_c": 19.2,
+            "humidity_pct": 56,
+            "wind_kph": 11.1,
+            "weather_desc": "Partly cloudy"
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "5:32",
+              "pace_min_km": "5:32",
+              "avg_hr": 146.0,
+              "max_hr": 167.0,
+              "avg_cadence": 163.484375,
+              "elevation_gain": 1.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 0.802,
+              "duration": "4:30",
+              "pace_min_km": "5:37",
+              "avg_hr": 164.0,
+              "max_hr": 167.0,
+              "avg_cadence": 168.203125,
+              "elevation_gain": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    "2026-09-16": {
+      "date": "2026-09-16",
+      "wellness": {
+        "date": "2026-09-16",
+        "sleep": {
+          "score": 87,
+          "duration_hrs": 7.57,
+          "deep_hrs": 1.08,
+          "rem_hrs": 1.58,
+          "light_hrs": 4.9,
+          "awake_hrs": 0.02
+        },
+        "hrv": {
+          "weekly_avg": 29,
+          "last_night": null,
+          "5min_high": 58,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 73,
+          "drained": 41
+        },
+        "avg_stress": null,
+        "resting_hr": 50.0
+      },
+      "activities": []
+    },
+    "2026-09-17": {
+      "date": "2026-09-17",
+      "wellness": {
+        "date": "2026-09-17",
+        "sleep": {
+          "score": 86,
+          "duration_hrs": 7.38,
+          "deep_hrs": 1.15,
+          "rem_hrs": 1.48,
+          "light_hrs": 4.75,
+          "awake_hrs": 0.33
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 103,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 52,
+          "drained": 69
+        },
+        "avg_stress": null,
+        "resting_hr": 50.0
+      },
+      "activities": []
+    },
+    "2026-09-18": {
+      "date": "2026-09-18",
+      "wellness": {
+        "date": "2026-09-18",
+        "sleep": {
+          "score": 64,
+          "duration_hrs": 5.9,
+          "deep_hrs": 1.13,
+          "rem_hrs": 0.97,
+          "light_hrs": 3.8,
+          "awake_hrs": 1.47
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 78,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 37,
+          "drained": 45
+        },
+        "avg_stress": null,
+        "resting_hr": 51.0
+      },
+      "activities": []
+    },
+    "2026-09-19": {
+      "date": "2026-09-19",
+      "wellness": {
+        "date": "2026-09-19",
+        "sleep": {
+          "score": 77,
+          "duration_hrs": 8.25,
+          "deep_hrs": 0.75,
+          "rem_hrs": 1.3,
+          "light_hrs": 6.2,
+          "awake_hrs": 0.45
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 49,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 49,
+          "drained": 52
+        },
+        "avg_stress": null,
+        "resting_hr": 52.0
+      },
+      "activities": [
+        {
+          "activity_id": 24421086850,
+          "name": "Wiltshire Running",
+          "type": "running",
+          "distance_km": 3.2,
+          "duration": "22:16",
+          "avg_hr": 141.0,
+          "max_hr": 158.0,
+          "avg_pace_min_km": "6:58",
+          "elevation_gain_m": 34.0,
+          "training_effect": 3.200000047683716,
+          "vo2max": 42.0,
+          "calories": 224.0,
+          "hr_drift_pct": 0.7,
+          "hr_zones": {
+            "zone_1_mins": 0.3,
+            "zone_2_mins": 0.4,
+            "zone_3_mins": 4.2,
+            "zone_4_mins": 13.9,
+            "zone_5_mins": 2.9
+          },
+          "weather": {
+            "temp_c": null,
+            "humidity_pct": null,
+            "wind_kph": null,
+            "weather_desc": ""
+          },
+          "splits": [
+            {
+              "split_number": 1,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "7:14",
+              "pace_min_km": "7:14",
+              "avg_hr": 141.0,
+              "max_hr": 158.0,
+              "avg_cadence": 160.296875,
+              "elevation_gain": 30.0
+            },
+            {
+              "split_number": 2,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:56",
+              "pace_min_km": "6:56",
+              "avg_hr": 144.0,
+              "max_hr": 157.0,
+              "avg_cadence": 165.265625,
+              "elevation_gain": 2.0
+            },
+            {
+              "split_number": 3,
+              "split_type": "lap",
+              "distance_km": 1.0,
+              "duration": "6:47",
+              "pace_min_km": "6:47",
+              "avg_hr": 140.0,
+              "max_hr": 148.0,
+              "avg_cadence": 166.984375,
+              "elevation_gain": 0.0
+            },
+            {
+              "split_number": 4,
+              "split_type": "lap",
+              "distance_km": 0.2,
+              "duration": "1:18",
+              "pace_min_km": "6:31",
+              "avg_hr": 137.0,
+              "max_hr": 143.0,
+              "avg_cadence": 168.71875,
+              "elevation_gain": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "2026-09-20": {
+      "date": "2026-09-20",
+      "wellness": {
+        "date": "2026-09-20",
+        "sleep": {
+          "score": 79,
+          "duration_hrs": 6.83,
+          "deep_hrs": 2.2,
+          "rem_hrs": 1.07,
+          "light_hrs": 3.57,
+          "awake_hrs": 0.13
+        },
+        "hrv": {
+          "weekly_avg": 30,
+          "last_night": null,
+          "5min_high": 67,
+          "status": "BALANCED"
+        },
+        "body_battery": {
+          "charged": 41,
+          "drained": 16
+        },
+        "avg_stress": null,
+        "resting_hr": 53.0
+      },
+      "activities": []
     }
   }
 }
